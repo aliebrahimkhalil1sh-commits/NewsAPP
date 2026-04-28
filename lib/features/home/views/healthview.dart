@@ -55,7 +55,7 @@ class HealthViews extends StatelessWidget {
                     return Newscard(
                       newsmodel: news,
                       onclickDetials: () {
-                        Navigator.push(
+                        Navigator.pushReplacement(
                           context,
                           MaterialPageRoute(
                             builder: (context) => Newsdetails(newsmodel: news),

@@ -19,7 +19,7 @@ class Categorylist extends StatelessWidget {
         title: "sports",
         image: "assets/sports.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Sportsviews()),
           );
@@ -29,7 +29,7 @@ class Categorylist extends StatelessWidget {
         title: "business",
         image: "assets/business.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Bussinesviews()),
           );
@@ -39,7 +39,7 @@ class Categorylist extends StatelessWidget {
         title: "General",
         image: "assets/general.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Homeview()),
           );
@@ -49,7 +49,7 @@ class Categorylist extends StatelessWidget {
         title: "health",
         image: "assets/health.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => HealthViews()),
           );
@@ -59,7 +59,7 @@ class Categorylist extends StatelessWidget {
         title: "science",
         image: "assets/science.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Scienceviews()),
           );
@@ -69,7 +69,7 @@ class Categorylist extends StatelessWidget {
         title: "entertainment",
         image: "assets/entertaiment.jpg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Entertainmentviews()),
           );
@@ -79,7 +79,7 @@ class Categorylist extends StatelessWidget {
         title: "Technology",
         image: "assets/technology.jpeg",
         ontap: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => Techviews()),
           );
