@@ -1,16 +1,54 @@
-# newsapp
+# News App 📰
 
-A new Flutter project.
+A simple Flutter News App built as part of my Flutter learning journey.
 
-## Getting Started
+The app fetches news articles from a REST API and displays them by category. Users can browse different news categories and open a details screen for each article.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Fetch news from API
+- Display news by categories
+- Reusable news card widget
+- News details screen
+- Loading state while fetching data
+- Basic error handling
+- App launcher icon
+- Splash screen
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Dio
+- REST API
+- Material Design
+
+---
+
+## What I Learned
+
+- How to consume APIs using Dio
+- How to convert JSON data into Dart models
+- How to use FutureBuilder
+- How to build reusable widgets
+- How to navigate between screens
+- How to handle null values from API responses
+- How to organize a simple Flutter project structure
+
+---
+
+## Screens
+
+- Home screen
+- Category news screen
+- News details screen
+
+---
+
+## Note
+
+This is a beginner-friendly project created to practice Flutter fundamentals and API integration.
