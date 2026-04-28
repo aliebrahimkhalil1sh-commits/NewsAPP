@@ -52,7 +52,7 @@ class Sportsviews extends StatelessWidget {
                   itemBuilder: (context, index) {
                     final news = articles[index];
 
-                    return Newscard(newsmodel: news, onclickDetials: () {                         Navigator.pushReplacement(
+                    return Newscard(newsmodel: news, onclickDetials: () {                         Navigator.push(
                           context,
                           MaterialPageRoute(
                             builder: (context) => Newsdetails(newsmodel: news),

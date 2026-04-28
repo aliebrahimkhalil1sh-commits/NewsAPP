@@ -50,7 +50,7 @@ class Generalview extends StatelessWidget {
             return Newscard(
               newsmodel: news,
               onclickDetials: () {
-                Navigator.pushReplacement(
+                Navigator.push(
                   context,
                   MaterialPageRoute(
                     builder: (context) => Newsdetails(newsmodel: news),
